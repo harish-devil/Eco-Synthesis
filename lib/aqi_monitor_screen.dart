@@ -19,8 +19,8 @@ class AqiMonitorScreen extends StatefulWidget {
 
 class _AqiMonitorScreenState extends State<AqiMonitorScreen> {
   // --- CONFIGURATION ---
-  final String waqiApiKey = "YOUR_GEMINI_API_KEY_HERE";
-  final String openWeatherApiKey = "YOUR_GEMINI_API_KEY_HERE";
+  final String waqiApiKey = "YOUR_WAQI_API_KEY_HERE";
+  final String openWeatherApiKey = "YOUR_OPENWEATHER_API_KEY_HERE";
 
   // YOUR GEMINI API KEY!
   static const String _geminiApiKey = 'YOUR_GEMINI_API_KEY_HERE';
